@@ -15,3 +15,6 @@ button:not(.auth-link):not(.auth-close):not(#sideClose):not(#menu){background:#8
 
 /* White emphasis and consistent bold button labels */
 h1,h2,h3,h4,strong,b,.side-logo strong,.stat strong,.subject strong{color:#fff;font-weight:800}.light h1,.light h2,.light h3,.light h4,.light strong,.light b,.light .side-logo strong,.light .stat strong,.light .subject strong{color:#21192d;font-weight:800}button:not(.auth-link):not(.auth-close):not(#sideClose):not(#menu),button.primary,button.primary *{color:#fff;font-weight:800}button:not(.auth-link):not(.auth-close):not(#sideClose):not(#menu) strong,button:not(.auth-link):not(.auth-close):not(#sideClose):not(#menu) b{color:#fff;font-weight:800}
+
+/* Primary versus secondary actions */
+button:not(.auth-link):not(.auth-close):not(#sideClose):not(#menu){background:#292832;border-color:#45434e;color:white;font-weight:800}button:not(.auth-link):not(.auth-close):not(#sideClose):not(#menu):hover{background:#383442;border-color:#60566e}button.primary,button#complete,button#check,button#openSlide,button#guestRegister,button.auth-submit{background:#8744dc!important;border-color:#8744dc!important;color:white!important;font-weight:800}button.primary:hover,button#complete:hover,button#check:hover,button#openSlide:hover,button#guestRegister:hover,button.auth-submit:hover{background:#7534c5!important}
